@@ -1,1 +1,254 @@
-<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"><title>John Heiner | Front End Designer</title><link rel="stylesheet" href="/stylesheets/app-abf1355811.css"><meta name="viewport" content="width=device-width,minimum-scale=1,maximum-scale=1,initial-scale=1"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="manifest" href="/manifest.json"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#000000"><meta name="theme-color" content="#ffffff"></head><body><div class="project-image-wrap"><div data-slug="lcld-crm" class="project-image" style="background-image: url(/images/projects/lcld-crm/desktop/home-4ef789dee5.jpg)"></div><div data-slug="the-winebow-group" class="project-image" style="background-image: url(/images/projects/winebow/featured-9d5b77c4d7.jpg)"></div><div data-slug="call-federal" class="project-image" style="background-image: url(/images/projects/call-federal/desktop/locations-9149313847.jpg)"></div><div data-slug="visible-proof" class="project-image" style="background-image: url(/images/projects/visible-proof/featured-e1b2eb27ad.jpg)"></div><div data-slug="medstar" class="project-image" style="background-image: url(/images/projects/medstar/featured-e3bcdf006b.jpg)"></div><div data-slug="jencare" class="project-image" style="background-image: url(/images/projects/jencare/desktop/home-97f09b6b28.jpg)"></div><div data-slug="print-n-play" class="project-image" style="background-image: url(/images/projects/print-n-play/desktop/home-0a23b0553b.jpg)"></div><div data-slug="sports-backers" class="project-image" style="background-image: url(/images/projects/sports-backers/desktop/home-b845b317f1.jpg)"></div><div data-slug="unboxed-technology" class="project-image" style="background-image: url(/images/projects/unboxed/desktop/home-b64421ff53.jpg)"></div><div data-slug="lcld" class="project-image" style="background-image: url(/images/projects/lcld/desktop/home-00e3e20d92.jpg)"></div><div data-slug="heartwood" class="project-image" style="background-image: url(/images/projects/heartwood/desktop/home-c32b0d3397.jpg)"></div></div><div class="site"><main class="main" role="main"><header class="header container"><h1><a href="/">John Heiner</a></h1><p>Front-End Designer</p></header><div class="content container"><p>Hi,<br>I'm a front-end designer who thrives on being a part of projects through their entire life-cycle. I conceptualize, strategize, design, and build digital products and solutions. If you'd like to chat, just shoot me an email at <a href="mailto:hi@johnheiner.com">hi@johnheiner.com</a>.</p><p>I live in Richmond, Virginia with my wife and daughter where I work as a designer and developer at COLAB. View a selection of my work below, or learn more <a href="/about">about me</a>.</p><h2>Projects</h2><ul class="project-list"><li><a href="/projects/lcld-crm/" data-target-slug="lcld-crm">LCLD CRM</a></li><li><a href="/projects/the-winebow-group/" data-target-slug="the-winebow-group">The Winebow Group</a></li><li><a href="/projects/call-federal/" data-target-slug="call-federal">Call Federal Credit Union</a></li><li><a href="/projects/visible-proof/" data-target-slug="visible-proof">Visible Proof</a></li><li><a href="/projects/medstar/" data-target-slug="medstar">MedStar Union Memorial Hospital Orthopedics</a></li><li><a href="/projects/jencare/" data-target-slug="jencare">JenCare</a></li><li><a href="/projects/print-n-play/" data-target-slug="print-n-play">Print n Play</a></li><li><a href="/projects/sports-backers/" data-target-slug="sports-backers">Sports Backers</a></li><li><a href="/projects/unboxed-technology/" data-target-slug="unboxed-technology">Unboxed Technology</a></li><li><a href="/projects/lcld/" data-target-slug="lcld">LCLD</a></li><li><a href="/projects/heartwood/" data-target-slug="heartwood">Heartwood Wealth Advisors</a></li></ul></div><div class="content content--pad container"><h3>Thanks for stopping by.</h3><p><a href="http://codepen.io/johnheiner/">Codepen</a> <a href="https://github.com/johnheiner">Github</a> <a href="https://www.instagram.com/johnheiner/">Instagram</a> <a href="https://twitter.com/johnheiner">Twitter</a> <a href="/resume">Resume</a> <a href="mailto:hi@johnheiner.com">hi@johnheiner.com</a></p></div></main></div><script src="/javascripts/app-e67ea42443798e379043.js"></script></body></html>
+<!doctype html>
+<html lang="en" class="h-full bg-white">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="John Heiner — engineering leader working across product design, front-end engineering, and enterprise content platforms." />
+  <title>John Heiner — Engineering Leader</title>
+
+  <!--
+    Tailwind's browser CDN keeps this site truly single-file and build-free.
+    For a larger production app you'd normally compile Tailwind, but for a
+    personal GitHub Pages resume this makes updates as simple as editing HTML.
+  -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --color-accent-50: #f0fdfa;
+      --color-accent-100: #ccfbf1;
+      --color-accent-500: #14b8a6;
+      --color-accent-600: #0d9488;
+      --color-accent-700: #0f766e;
+    }
+
+    @layer base {
+      html { scroll-behavior: smooth; }
+      body { @apply text-zinc-700 antialiased; }
+      ::selection { @apply bg-accent-100 text-accent-700; }
+    }
+
+    @media print {
+      @page { margin: 0.55in; size: letter; }
+      html, body { background: white !important; }
+      .print-hide { display: none !important; }
+      .print-break-avoid { break-inside: avoid; }
+      .print-shadow-none { box-shadow: none !important; }
+      a { color: inherit !important; text-decoration: none !important; }
+    }
+  </style>
+</head>
+
+<body class="min-h-full bg-white">
+  <main class="mx-auto max-w-5xl px-6 py-14 sm:px-10 sm:py-20 lg:px-12 lg:py-24">
+
+    <!-- ================================================================
+      HEADER
+      Update your contact links here.
+    ================================================================= -->
+    <header class="max-w-3xl">
+      <div class="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-zinc-100 text-lg font-semibold tracking-tight text-zinc-900 ring-1 ring-zinc-200">
+        JH
+      </div>
+
+      <h1 class="text-4xl font-bold tracking-tight text-zinc-900 sm:text-5xl">
+        John Heiner
+      </h1>
+
+      <p class="mt-4 text-xl font-medium leading-8 text-zinc-600 sm:text-2xl">
+        Engineering leader building content platforms and the tools people use to create digital experiences.
+      </p>
+
+      <p class="mt-6 max-w-2xl text-base leading-7 text-zinc-600 sm:text-lg sm:leading-8">
+        I’ve spent my career at the intersection of product design, front-end engineering, and enterprise platforms. Today I lead engineering for a large-scale headless CMS, working across customers, product, and engineering to turn complex content and integration needs into scalable technical solutions.
+      </p>
+
+      <div class="print-hide mt-7 flex flex-wrap items-center gap-x-5 gap-y-3 text-sm font-medium text-zinc-600">
+        <span class="inline-flex items-center gap-2">
+          <svg viewBox="0 0 24 24" class="h-4 w-4 fill-none stroke-current" stroke-width="1.75" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          Richmond, Virginia
+        </span>
+        <!-- Replace # with your actual URLs -->
+        <a href="#" class="inline-flex items-center gap-2 transition hover:text-accent-600">
+          <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current" aria-hidden="true"><path d="M6.5 8.5H3V20h3.5V8.5ZM4.75 3A2 2 0 1 0 4.75 7a2 2 0 0 0 0-4ZM20.5 13.4c0-3.5-1.9-5.1-4.5-5.1-2.1 0-3 1.1-3.5 1.9V8.5H9V20h3.5v-5.7c0-1.5.3-3 2.2-3 1.9 0 1.9 1.8 1.9 3.1V20H20l.5-6.6Z"/></svg>
+          LinkedIn
+        </a>
+        <a href="mailto:you@example.com" class="inline-flex items-center gap-2 transition hover:text-accent-600">
+          <svg viewBox="0 0 24 24" class="h-4 w-4 fill-none stroke-current" stroke-width="1.75" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+          Email
+        </a>
+      </div>
+    </header>
+
+    <div class="mt-16 border-t border-zinc-200 pt-12 sm:mt-20 sm:pt-16">
+      <div class="grid gap-14 lg:grid-cols-[minmax(0,1fr)_15rem] lg:gap-16">
+
+        <div>
+          <!-- ============================================================
+            EXPERIENCE
+          ============================================================= -->
+          <section aria-labelledby="experience-heading">
+            <h2 id="experience-heading" class="text-sm font-semibold uppercase tracking-[0.18em] text-zinc-400">
+              Experience
+            </h2>
+
+            <div class="mt-8 space-y-12">
+              <article class="print-break-avoid grid gap-3 sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-8">
+                <div class="text-sm leading-6 text-zinc-500">
+                  <div>2026 — Present</div>
+                  <div class="mt-1 font-medium text-zinc-700">Capital One</div>
+                </div>
+                <div>
+                  <h3 class="text-lg font-semibold text-zinc-900">Senior Manager, Software Engineering</h3>
+                  <p class="mt-3 leading-7 text-zinc-600">
+                    Lead engineering for enterprise CMS capabilities spanning authoring UI, content APIs, delivery, and the evolution toward a hybrid headless platform. Responsible for technical direction, people leadership, operating model, customer enablement, and delivery across cross-functional initiatives.
+                  </p>
+                  <ul class="mt-4 space-y-2.5 text-[15px] leading-6 text-zinc-600">
+                    <li class="flex gap-3"><span class="mt-[0.65rem] h-1 w-1 shrink-0 rounded-full bg-accent-500"></span><span>Leading the next phase of visual authoring and Experience Builder, creating a reusable framework that can support web, email, push, and other channels.</span></li>
+                    <li class="flex gap-3"><span class="mt-[0.65rem] h-1 w-1 shrink-0 rounded-full bg-accent-500"></span><span>Scaling ownership across technical leads and delivery teams to reduce single-threaded dependency and improve execution across a broad platform portfolio.</span></li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="print-break-avoid grid gap-3 sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-8">
+                <div class="text-sm leading-6 text-zinc-500">
+                  <div>Prior roles</div>
+                  <div class="mt-1 font-medium text-zinc-700">Capital One</div>
+                </div>
+                <div>
+                  <h3 class="text-lg font-semibold text-zinc-900">Engineering Lead — Enterprise CMS</h3>
+                  <p class="mt-3 leading-7 text-zinc-600">
+                    Progressed from front-end engineering into platform-wide technical leadership for Chariot / CaaS 2.0, an enterprise content platform used by internal teams to power customer-facing digital experiences.
+                  </p>
+                  <ul class="mt-4 space-y-2.5 text-[15px] leading-6 text-zinc-600">
+                    <li class="flex gap-3"><span class="mt-[0.65rem] h-1 w-1 shrink-0 rounded-full bg-accent-500"></span><span>Led a multi-year migration from the legacy CMS to the next-generation headless platform across roughly 50 domains and hundreds of users, with no consuming application changes or downtime.</span></li>
+                    <li class="flex gap-3"><span class="mt-[0.65rem] h-1 w-1 shrink-0 rounded-full bg-accent-500"></span><span>Owned strategy, requirements, design, and implementation for major authoring improvements, including live preview and visual authoring capabilities.</span></li>
+                    <li class="flex gap-3"><span class="mt-[0.65rem] h-1 w-1 shrink-0 rounded-full bg-accent-500"></span><span>Identified critical functionality gaps in the legacy-to-new-platform migration and defined the technical strategy to close them before they impacted customers.</span></li>
+                    <li class="flex gap-3"><span class="mt-[0.65rem] h-1 w-1 shrink-0 rounded-full bg-accent-500"></span><span>Redesigned document lock and unlock behavior after nearly 300 related support requests; the resulting changes eliminated that class of support ticket after release.</span></li>
+                    <li class="flex gap-3"><span class="mt-[0.65rem] h-1 w-1 shrink-0 rounded-full bg-accent-500"></span><span>Built onboarding office hours, documentation, and self-service training that helped teams adopt the platform while reducing reliance on direct engineering support.</span></li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="print-break-avoid grid gap-3 sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-8">
+                <div class="text-sm leading-6 text-zinc-500">
+                  <div>Earlier</div>
+                  <div class="mt-1 font-medium text-zinc-700">Capital One</div>
+                </div>
+                <div>
+                  <h3 class="text-lg font-semibold text-zinc-900">Manager, Card Experience Design</h3>
+                  <p class="mt-3 leading-7 text-zinc-600">
+                    Managed a small design team and led product design initiatives across major card experiences, combining traditional product design with creative technology and front-end prototyping.
+                  </p>
+                  <ul class="mt-4 space-y-2.5 text-[15px] leading-6 text-zinc-600">
+                    <li class="flex gap-3"><span class="mt-[0.65rem] h-1 w-1 shrink-0 rounded-full bg-accent-500"></span><span>Led design work across Credit Card Rewards, Multi-User Accounts, Capital One Shopping, and Card Referrals.</span></li>
+                    <li class="flex gap-3"><span class="mt-[0.65rem] h-1 w-1 shrink-0 rounded-full bg-accent-500"></span><span>Built and led a Creative Technology practice supporting the re-imagining of Capital One’s flagship mobile application.</span></li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="print-break-avoid grid gap-3 sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-8">
+                <div class="text-sm leading-6 text-zinc-500">
+                  <div>Earlier career</div>
+                </div>
+                <div>
+                  <h3 class="text-lg font-semibold text-zinc-900">Digital Product Design & Front-End Engineering</h3>
+                  <p class="mt-3 leading-7 text-zinc-600">
+                    Earlier roles included digital product and web work for USA TODAY and Army.mil, establishing the design and engineering foundation that continues to shape how I approach platform products today.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- ============================================================
+            SELECTED IMPACT
+          ============================================================= -->
+          <section class="mt-16 border-t border-zinc-200 pt-12 sm:mt-20 sm:pt-16" aria-labelledby="impact-heading">
+            <h2 id="impact-heading" class="text-sm font-semibold uppercase tracking-[0.18em] text-zinc-400">
+              Selected impact
+            </h2>
+
+            <div class="mt-8 grid gap-5 sm:grid-cols-2">
+              <div class="print-break-avoid rounded-2xl border border-zinc-200 p-5">
+                <div class="text-3xl font-bold tracking-tight text-zinc-900">~50</div>
+                <p class="mt-2 text-sm leading-6 text-zinc-600">Domains migrated to a next-generation headless CMS without application changes or downtime.</p>
+              </div>
+              <div class="print-break-avoid rounded-2xl border border-zinc-200 p-5">
+                <div class="text-3xl font-bold tracking-tight text-zinc-900">300</div>
+                <p class="mt-2 text-sm leading-6 text-zinc-600">Approximate unlock-related support requests addressed by a product and workflow redesign.</p>
+              </div>
+              <div class="print-break-avoid rounded-2xl border border-zinc-200 p-5">
+                <div class="text-3xl font-bold tracking-tight text-zinc-900">0</div>
+                <p class="mt-2 text-sm leading-6 text-zinc-600">That class of unlock support ticket after the new solution was released.</p>
+              </div>
+              <div class="print-break-avoid rounded-2xl border border-zinc-200 p-5">
+                <div class="text-3xl font-bold tracking-tight text-zinc-900">Design → Eng</div>
+                <p class="mt-2 text-sm leading-6 text-zinc-600">Career path spanning product design, front-end engineering, platform architecture, and engineering leadership.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- ==============================================================
+          SIDEBAR
+        =============================================================== -->
+        <aside class="space-y-10 lg:border-l lg:border-zinc-200 lg:pl-8">
+          <section class="print-break-avoid">
+            <h2 class="text-sm font-semibold text-zinc-900">Focus</h2>
+            <div class="mt-4 flex flex-wrap gap-2 lg:block lg:space-y-2">
+              <span class="inline-flex rounded-full bg-zinc-100 px-3 py-1.5 text-xs font-medium text-zinc-700 lg:flex lg:w-fit">Engineering leadership</span>
+              <span class="inline-flex rounded-full bg-zinc-100 px-3 py-1.5 text-xs font-medium text-zinc-700 lg:flex lg:w-fit">Enterprise CMS</span>
+              <span class="inline-flex rounded-full bg-zinc-100 px-3 py-1.5 text-xs font-medium text-zinc-700 lg:flex lg:w-fit">Headless architecture</span>
+              <span class="inline-flex rounded-full bg-zinc-100 px-3 py-1.5 text-xs font-medium text-zinc-700 lg:flex lg:w-fit">Developer experience</span>
+              <span class="inline-flex rounded-full bg-zinc-100 px-3 py-1.5 text-xs font-medium text-zinc-700 lg:flex lg:w-fit">Product strategy</span>
+              <span class="inline-flex rounded-full bg-zinc-100 px-3 py-1.5 text-xs font-medium text-zinc-700 lg:flex lg:w-fit">Visual authoring</span>
+            </div>
+          </section>
+
+          <section class="print-break-avoid">
+            <h2 class="text-sm font-semibold text-zinc-900">Technical</h2>
+            <ul class="mt-4 space-y-2 text-sm leading-6 text-zinc-600">
+              <li>JavaScript / TypeScript</li>
+              <li>Vue.js / React</li>
+              <li>REST APIs & SDKs</li>
+              <li>Headless CMS</li>
+              <li>Micro-frontends</li>
+              <li>Content delivery & CDN</li>
+              <li>Design systems</li>
+              <li>AI-assisted authoring</li>
+            </ul>
+          </section>
+
+          <section class="print-break-avoid">
+            <h2 class="text-sm font-semibold text-zinc-900">Leadership</h2>
+            <ul class="mt-4 space-y-2 text-sm leading-6 text-zinc-600">
+              <li>Platform strategy</li>
+              <li>Technical direction</li>
+              <li>People leadership</li>
+              <li>Cross-functional alignment</li>
+              <li>Customer enablement</li>
+              <li>Mentoring & coaching</li>
+              <li>Operating model design</li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+    </div>
+
+    <footer class="print-hide mt-16 border-t border-zinc-200 pt-8 text-sm text-zinc-400 sm:mt-20">
+      <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <p>© <span id="year"></span> John Heiner</p>
+        <button type="button" onclick="window.print()" class="w-fit font-medium text-zinc-500 transition hover:text-accent-600">
+          Print / Save as PDF
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
